@@ -24,6 +24,10 @@ namespace CollegeEnrolement.Service.Controllers
             try
             {
                 resultstud = await _context.Departments.ToListAsync();
+                //resultstud.ForEach(department =>
+                //{
+                //    department.Students = _context.Students.Where(s => s.DepartmentId == department.Id).ToList();
+                //});
             }
             catch (Exception ex)
             {
